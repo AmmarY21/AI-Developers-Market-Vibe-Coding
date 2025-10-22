@@ -11,7 +11,7 @@ export const About = () => {
             <h2 className="text-4xl md:text-5xl font-bold mb-4">
               Built by an AI Engineer
               <br />
-              <span className="gradient-primary bg-clip-text text-transparent">
+              <span className="text-primary">
                 Who Builds for Engineers
               </span>
             </h2>

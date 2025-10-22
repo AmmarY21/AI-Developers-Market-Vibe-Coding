@@ -30,7 +30,7 @@ export const Hero = () => {
         <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
           Empowering Developers with
           <br />
-          <span className="gradient-primary bg-clip-text text-transparent">
+          <span className="text-primary">
             Ready-to-Use AI Tools
           </span>
         </h1>
@@ -58,7 +58,7 @@ export const Hero = () => {
             { value: "24/7", label: "Support" },
           ].map((stat, i) => (
             <div key={i} className="animate-fade-in" style={{ animationDelay: `${i * 100}ms` }}>
-              <div className="text-3xl md:text-4xl font-bold gradient-primary bg-clip-text text-transparent">
+              <div className="text-3xl md:text-4xl font-bold text-primary">
                 {stat.value}
               </div>
               <div className="text-sm text-muted-foreground mt-1">{stat.label}</div>

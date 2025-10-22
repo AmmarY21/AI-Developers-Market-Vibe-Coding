@@ -16,7 +16,7 @@ interface ProductCardProps {
 export const ProductCard = ({ id, title, description, price, category, image }: ProductCardProps) => {
   return (
     <Card className="overflow-hidden hover-lift group">
-      <div className="relative h-48 overflow-hidden bg-gradient-to-br from-primary/10 to-accent/10">
+      <div className="relative h-48 overflow-hidden bg-muted">
         <img
           src={image}
           alt={title}
@@ -33,7 +33,7 @@ export const ProductCard = ({ id, title, description, price, category, image }: 
       </CardHeader>
 
       <CardContent>
-        <div className="text-3xl font-bold gradient-primary bg-clip-text text-transparent">
+        <div className="text-3xl font-bold text-primary">
           ${price}
         </div>
       </CardContent>

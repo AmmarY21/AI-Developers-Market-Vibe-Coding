@@ -253,7 +253,7 @@ const ProductDetail = () => {
               <h1 className="text-4xl font-bold mb-4">{product.title}</h1>
               <p className="text-xl text-muted-foreground mb-6">{product.description}</p>
 
-              <div className="text-5xl font-bold gradient-primary bg-clip-text text-transparent mb-8">
+              <div className="text-5xl font-bold text-primary mb-8">
                 ${product.price}
               </div>
 
@@ -316,7 +316,7 @@ const ProductDetail = () => {
                 <Link key={related.id} to={`/product/${related.id}`}>
                   <Card className="hover-lift p-6">
                     <h3 className="font-semibold mb-2">{related.title}</h3>
-                    <div className="text-2xl font-bold gradient-primary bg-clip-text text-transparent">
+                    <div className="text-2xl font-bold text-primary">
                       ${related.price}
                     </div>
                   </Card>
