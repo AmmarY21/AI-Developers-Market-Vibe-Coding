@@ -1,73 +1,108 @@
-# Welcome to your Lovable project
+# ammars-ai-forge
 
-## Project info
+Create a modern, minimalistic digital products store for an AI engineer named Ammar Ragab, focused on selling datasets, AI templates, and pre-trained machine learning models.
 
-**URL**: https://lovable.dev/projects/34f93d99-c363-48cc-b116-d7ab891018f4
+🔹 General Style & Vibe
 
-## How can I edit this code?
+Clean, premium, and futuristic aesthetic — white background with soft shadows, subtle gradient accents (blue–purple tone).
 
-There are several ways of editing your application.
+Rounded cards, smooth micro-animations, and fast page transitions.
 
-**Use Lovable**
+Responsive design for desktop, tablet, and mobile.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/34f93d99-c363-48cc-b116-d7ab891018f4) and start prompting.
+Use a professional yet friendly vibe (similar to Framer/Typedream stores).
 
-Changes made via Lovable will be committed automatically to this repo.
+🔹 Website Structure
 
-**Use your preferred IDE**
+1. Hero Section
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Headline: “Empowering Developers with Ready-to-Use AI Tools.”
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Sub-text: “Explore curated datasets, pre-trained models, and smart templates — built to accelerate your next innovation.”
 
-Follow these steps:
+CTA Button: “Browse Products” → scrolls to product grid.
+
+Background: subtle particle animation or gradient.
+
+2. Product Showcase
+
+Grid layout with image, name, short description, price, and “Add to Cart / View Details.”
+
+Example items:
+
+“Sentiment Analysis Model – Fine-Tuned DistilBERT” ($39)
+
+“Customer Support Dataset – English/Arabic Chats” ($19)
+
+“DeepFake Detection Dataset (Celeb-DF Processed)” ($49)
+
+“AI Portfolio Template – Responsive Design” ($15)
+
+3. Product Detail Page
+
+Title, description, key features, sample preview (image or download), price, and “Buy Now” button.
+
+Related products carousel.
+
+4. About Section
+
+Title: “Built by an AI Engineer Who Builds for Engineers.”
+
+Short bio of Ammar Ragab — AI Engineer & Developer passionate about open-source, ML, and automation tools.
+
+5. Testimonials / Reviews Section
+
+Include 2-3 placeholder reviews from users praising product quality and instant delivery.
+
+6. Contact / Footer
+
+Email: ammar.y.ragab@gmail.com
+
+Social icons: LinkedIn, GitHub, Kaggle.
+
+Copyright text.
+
+🔹 Integrations & Functionality
+
+Enable secure digital downloads for paid products.
+
+Integrate Gumroad or Stripe for payments.
+
+Include a newsletter form for updates about new releases.
+
+SEO optimized for terms like “AI datasets,” “pre-trained models,” and “ML templates.”
+
+🔹 Bonus Touches
+
+Add hover effects on cards (slight scale-up).
+
+Include a simple dark mode toggle.
+
+Optional “Freebies” section for free downloads (email signup required).
+
+🔹 Deliverable
+
+Generate a fully structured, responsive website ready to edit and publish. Include demo content and placeholder images.
+
+This project was built with [Lovable](https://lovable.dev).
+
+**Live app**: https://ammars-ai-forge.lovable.app
+
+## Build with Lovable
+
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/34f93d99-c363-48cc-b116-d7ab891018f4).
+
+- **Ship faster**: describe what you want to build and Lovable handles the code.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+
+## Development
+
+Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
+git clone <this-repository-url>
+cd <repository-name>
 npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
 npm run dev
 ```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/34f93d99-c363-48cc-b116-d7ab891018f4) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
